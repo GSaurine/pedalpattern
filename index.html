@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PedalPattern · Do plano ao pedal, num clique</title>
+  <meta name="description" content="Aplicação para Windows e macOS para criar treinos de ciclismo estruturados, descobrir treinos da comunidade e enviá-los para o Zwift com um clique." />
+  <meta name="theme-color" content="#0C141D" />
+  <link rel="icon" type="image/svg+xml" href="assets/pedalpattern-symbol.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PedalPattern" />
+  <meta property="og:description" content="Do plano ao pedal, num clique." />
+  <meta property="og:image" content="assets/apple-touch-icon.png" />
+  <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="PedalPattern, início">
+        <img src="assets/pedalpattern-symbol.svg" alt="" width="40" height="40" />
+        <span>PedalPattern</span>
+      </a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li><a href="#funcionalidades">Funcionalidades</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#perguntas">Perguntas</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-small" href="#descarregar">Descarregar</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- 1. O que é -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal-group">
+          <p class="eyebrow reveal">Create. Discover. Share.</p>
+          <h1 class="reveal" style="--d:1">Do plano ao pedal,<br /><span class="accent">num clique.</span></h1>
+          <p class="lead reveal" style="--d:2">
+            A PedalPattern é uma aplicação para computador onde cria treinos de ciclismo estruturados,
+            descobre treinos de outros ciclistas e os envia para o Zwift, sem procurar pastas nem mover ficheiros.
+          </p>
+          <div class="hero-actions reveal" style="--d:3">
+            <a class="btn btn-primary" href="#descarregar" data-hero-download>
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+              <span data-hero-label>Descarregar a aplicação</span>
+            </a>
+            <a class="btn btn-secondary" href="#como-funciona">Ver como funciona</a>
+          </div>
+          <p class="hero-note reveal" style="--d:4">Para Windows 10 e 11 e para macOS. Versão inicial em desenvolvimento.</p>
+        </div>
+
+        <figure class="hero-graph reveal reveal-right" style="--d:2" aria-labelledby="grafico-legenda">
+          <div class="graph-card">
+            <div class="graph-head">
+              <div>
+                <p class="graph-title">Limiar 3 × 8 min</p>
+                <p class="graph-meta"><span>60 min</span><span>FTP 250 W</span></p>
+              </div>
+              <span class="tag">Exemplo</span>
+            </div>
+            <svg class="power-graph" viewBox="0 0 600 220" role="img" aria-label="Gráfico de potência: aquecimento progressivo, três intervalos de 8 minutos a 105% do FTP com recuperações de 4 minutos e arrefecimento.">
+              <line class="ftp-line" x1="0" y1="80" x2="600" y2="80" />
+              <text class="ftp-label" x="596" y="72" text-anchor="end">FTP</text>
+              <polygon fill="#43C7BD" class="bar" style="--i:1" points="1,210 1,145 99,112.5 99,210" />
+              <rect fill="#43C7BD" class="bar" style="--i:2" x="101" y="125.5" width="48" height="84.5" rx="3" />
+              <rect fill="#F5D45C" class="bar" style="--i:3" x="151" y="73.5" width="78" height="136.5" rx="3" />
+              <rect fill="#5DA9E9" class="bar" style="--i:4" x="231" y="138.5" width="38" height="71.5" rx="3" />
+              <rect fill="#F5D45C" class="bar" style="--i:5" x="271" y="73.5" width="78" height="136.5" rx="3" />
+              <rect fill="#5DA9E9" class="bar" style="--i:6" x="351" y="138.5" width="38" height="71.5" rx="3" />
+              <rect fill="#F5D45C" class="bar" style="--i:7" x="391" y="73.5" width="78" height="136.5" rx="3" />
+              <rect fill="#5DA9E9" class="bar" style="--i:8" x="471" y="138.5" width="38" height="71.5" rx="3" />
+              <polygon fill="#5DA9E9" class="bar" style="--i:9" points="511,210 511,125.5 599,151.5 599,210" />
+            </svg>
+            <figcaption id="grafico-legenda" class="graph-legend">
+              <span><i style="background:#5DA9E9"></i>Z1 Recuperação</span>
+              <span><i style="background:#43C7BD"></i>Z2 Resistência</span>
+              <span><i style="background:#F5D45C"></i>Z4 Limiar · 105%</span>
+            </figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Para quem -->
+    <section class="section audience" aria-labelledby="para-quem">
+      <div class="container split">
+        <div class="split-aside reveal">
+          <p class="eyebrow">Para quem</p>
+          <h2 id="para-quem" class="section-title">Feita para quem treina, não para quem gosta de configurar software</h2>
+          <p class="lead">Conhece o seu FTP, as zonas e os intervalos. A PedalPattern trata do resto.</p>
+        </div>
+        <ul class="promises">
+          <li class="promise reveal" style="--d:1"><span class="promise-value">18 px</span><span><strong>Letra grande</strong> em toda a aplicação, com bom contraste no tema escuro.</span></li>
+          <li class="promise reveal" style="--d:2"><span class="promise-value">1 clique</span><span><strong>Botões evidentes</strong> e poucos passos entre criar um treino e pedalar.</span></li>
+          <li class="promise reveal" style="--d:3"><span class="promise-value">0 pastas</span><span><strong>Sem procurar ficheiros:</strong> a aplicação encontra a pasta do Zwift sozinha.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 e 4. Funcionalidades -->
+    <section id="funcionalidades" class="section" aria-labelledby="titulo-funcionalidades">
+      <div class="container split">
+        <div class="split-aside reveal">
+          <p class="eyebrow">Funcionalidades</p>
+          <h2 id="titulo-funcionalidades" class="section-title">Tudo o que precisa para o próximo treino</h2>
+          <p class="lead">Criar, descobrir e partilhar, num só sítio.</p>
+        </div>
+        <div class="features">
+          <article class="card feature reveal" style="--d:1">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></div>
+            <h3>Criar treinos</h3>
+            <p>Junte aquecimento, intervalos, recuperação e arrefecimento. O gráfico de potência mostra o treino à medida que o constrói, com as zonas calculadas a partir do seu FTP.</p>
+          </article>
+          <article class="card feature reveal" style="--d:2">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/></svg></div>
+            <h3>Descobrir na biblioteca</h3>
+            <p>Procure treinos publicados por outros ciclistas por objetivo e duração, guarde os favoritos e dê um gosto aos que mais lhe servem.</p>
+          </article>
+          <article class="card feature reveal" style="--d:3">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></div>
+            <h3>Enviar para o Zwift</h3>
+            <p>A aplicação encontra sozinha a pasta de treinos do Zwift no seu computador. Um clique e o treino aparece em Workouts → Custom.</p>
+          </article>
+          <article class="card feature reveal" style="--d:4">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 17H7A5 5 0 0 1 7 7h2M15 7h2a5 5 0 0 1 0 10h-2M8 12h8"/></svg></div>
+            <h3>Ligar a outras aplicações</h3>
+            <p>Agende treinos no calendário do intervals.icu, prepare-os para o TrainingPeaks e o MyWhoosh, ou guarde o ficheiro .zwo onde quiser.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Como funciona -->
+    <section id="como-funciona" class="section section-alt" aria-labelledby="titulo-como">
+      <div class="container">
+        <p class="eyebrow reveal">Como funciona</p>
+        <h2 id="titulo-como" class="section-title reveal">Do computador para a bicicleta em três passos</h2>
+        <ol class="steps">
+          <li class="step reveal" style="--d:1">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3>Instale e indique o seu FTP</h3>
+            <p>Descarregue a aplicação, abra-a e escreva o seu FTP. Se usa o intervals.icu, pode importá-lo de lá.</p>
+          </li>
+          <li class="step reveal" style="--d:2">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3>Crie ou escolha um treino</h3>
+            <p>Comece de um modelo, construa o seu bloco a bloco ou escolha um treino da biblioteca da comunidade.</p>
+          </li>
+          <li class="step reveal" style="--d:3">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3>Envie e comece a pedalar</h3>
+            <p>Clique em <strong>Enviar para o Zwift</strong>. Abra o Zwift e encontre o treino em Workouts → Custom.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Descarregar -->
+    <section id="descarregar" class="section" aria-labelledby="titulo-descarregar">
+      <div class="container split">
+        <div class="split-aside reveal">
+          <p class="eyebrow">Descarregar</p>
+          <h2 id="titulo-descarregar" class="section-title">Descarregar a PedalPattern</h2>
+          <p class="lead">Versão <span data-version>0.1.0</span>. Escolha o seu sistema.</p>
+          <p class="download-note">A PedalPattern ainda está em desenvolvimento. Os instaladores ficam disponíveis aqui assim que a primeira versão pública estiver pronta.</p>
+        </div>
+
+        <div class="downloads">
+          <article class="card download reveal" style="--d:1" data-os="windows">
+            <span class="recommended" hidden>Recomendado para este computador</span>
+            <div class="os-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM12 4.3 21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.3z"/></svg></div>
+            <h3>Windows</h3>
+            <p class="requirements">Windows 10 ou 11, 64 bits</p>
+            <a class="btn btn-primary btn-block" data-download="windows" href="#descarregar" aria-disabled="true">Em breve</a>
+            <p class="file-info" data-file-info="windows">Instalador .msi</p>
+          </article>
+
+          <article class="card download reveal" style="--d:2" data-os="macos">
+            <span class="recommended" hidden>Recomendado para este computador</span>
+            <div class="os-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.3c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-.9-2.5-3.6ZM14.1 5.6c.6-.8 1.1-1.8 1-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-1 2.8 1 .1 2.1-.5 2.7-1.3Z"/></svg></div>
+            <h3>macOS</h3>
+            <p class="requirements">macOS 11 ou mais recente, Apple Silicon e Intel</p>
+            <a class="btn btn-primary btn-block" data-download="macos" href="#descarregar" aria-disabled="true">Em breve</a>
+            <p class="file-info" data-file-info="macos">Imagem de disco .dmg</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Perguntas -->
+    <section id="perguntas" class="section section-alt" aria-labelledby="titulo-perguntas">
+      <div class="container split">
+        <div class="split-aside reveal">
+          <p class="eyebrow">Perguntas</p>
+          <h2 id="titulo-perguntas" class="section-title">Perguntas frequentes</h2>
+          <p class="lead">As dúvidas mais comuns, em respostas curtas.</p>
+        </div>
+        <div class="faq">
+          <details class="reveal" style="--d:1">
+            <summary>Preciso de ter o Zwift instalado?</summary>
+            <p>Só se quiser enviar treinos diretamente para o Zwift. Pode criar e guardar treinos, enviá-los para o intervals.icu ou guardar o ficheiro .zwo sem ter o Zwift no computador.</p>
+          </details>
+          <details class="reveal" style="--d:2">
+            <summary>A PedalPattern é uma aplicação oficial da Zwift?</summary>
+            <p>Não. A PedalPattern é um projeto independente, sem qualquer ligação, patrocínio ou aprovação da Zwift. Apenas guarda os treinos no formato que o Zwift sabe abrir.</p>
+          </details>
+          <details class="reveal" style="--d:3">
+            <summary>E se a aplicação não encontrar a pasta do Zwift?</summary>
+            <p>A aplicação mostra onde procurou e deixa-o escolher a pasta uma única vez. A partir daí, os envios seguintes são automáticos.</p>
+          </details>
+          <details class="reveal" style="--d:4">
+            <summary>Os meus dados de acesso ao intervals.icu ficam seguros?</summary>
+            <p>A chave ou ligação fica guardada no cofre do próprio sistema (Gestor de Credenciais do Windows ou Porta-chaves do macOS) e nunca é enviada para os servidores da PedalPattern. Pode desligar a qualquer momento nas Definições da aplicação. Saiba mais na <a href="privacidade.html#desligar">política de privacidade</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand-small" href="#">
+        <img src="assets/pedalpattern-symbol.svg" alt="" width="28" height="28" />
+        <span>PedalPattern</span>
+      </a>
+      <p class="disclaimer">
+        Zwift, intervals.icu, TrainingPeaks e MyWhoosh são marcas dos respetivos proprietários.
+        A PedalPattern não é afiliada, patrocinada nem aprovada por nenhuma delas.
+      </p>
+      <p class="copyright"><a href="termos.html">Termos</a> · <a href="privacidade.html">Privacidade</a> · © <span data-year>2026</span> PedalPattern</p>
+    </div>
+  </footer>
+</body>
+</html>
